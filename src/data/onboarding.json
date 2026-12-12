@@ -1,0 +1,5 @@
+[
+  { "icon": "car-sport", "title": "Your garage in your pocket", "body": "Add one or more vehicles and keep every receipt, fill-up and service in one place." },
+  { "icon": "speedometer", "title": "Real fuel economy", "body": "Log fill-ups to see L/100 km and cost per kilometre, measured accurately from full tank to full tank." },
+  { "icon": "build", "title": "Never miss a service", "body": "Set intervals by distance or time. Garage shows what’s due and reminds you on this device." }
+]
